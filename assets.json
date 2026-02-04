@@ -1,0 +1,32 @@
+{
+  "WS-ABC-0001": {
+    "FULL UNIQUE ASSET TAG": "WS-ABC-0001",
+    "QR CODE": "WS-ABC-0001",
+    "Tag Type": "Permanent",
+    "Qty.": 1,
+    "Portfolio Name": "Wadi Safar",
+    "District Name": "North Gate",
+    "Building Name": "Visitor Center",
+    "Building Area": "Lobby",
+    "Floor Name": "Ground Floor",
+    "Asset Type Name": "AHU",
+    "Description": "Air Handling Unit - Example",
+    "Country of Origin": "KSA",
+    "System Name": "HVAC"
+  },
+  "WS-ABC-0002": {
+    "FULL UNIQUE ASSET TAG": "WS-ABC-0002",
+    "QR CODE": "WS-ABC-0002",
+    "Tag Type": "Temporary",
+    "Qty.": 2,
+    "Portfolio Name": "Wadi Safar",
+    "District Name": "East Gate",
+    "Building Name": "Gate House",
+    "Building Area": "MEP Room",
+    "Floor Name": "Level 01",
+    "Asset Type Name": "DB",
+    "Description": "Distribution Board - Example",
+    "Country of Origin": "UAE",
+    "System Name": "Electrical"
+  }
+}
